@@ -1,0 +1,9 @@
+:root { --md-text-font: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; }
+[data-md-color-primary="teal"] { --md-primary-fg-color: #123e40; --md-accent-fg-color: #00695e; }
+.md-typeset { font-size: .83rem; line-height: 1.85; }
+.md-typeset h1, .md-typeset h2 { color: #183337; font-weight: 700; letter-spacing: -.025em; }
+.md-typeset h2 { border-bottom: 1px solid #dce8e6; padding-bottom: .4em; }
+.md-typeset img { max-width: 100%; height: auto; }
+.md-nav { font-size: .72rem; }
+.md-nav__link--active { font-weight: 700; }
+.md-content__inner { max-width: 54rem; margin-inline: auto; padding-inline: clamp(.75rem, 2vw, 1.6rem); }
